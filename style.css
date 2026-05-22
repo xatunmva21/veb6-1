@@ -1,0 +1,24 @@
+th {
+    background-color: rgb(6, 46, 91);
+    color: white;
+    padding: 12px;
+}
+.task1 {
+    border-collapse: collapse;
+    width: 60%;
+    margin: 30px auto;
+}
+td {
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    padding: 10px;
+}
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+.movcud {
+    background-color: #5cb85c;
+    color: white;
+    padding: 3px 12px;
+    border-radius: 15px;
+}
